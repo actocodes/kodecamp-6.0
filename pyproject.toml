@@ -1,0 +1,37 @@
+[project]
+name = "kodecamp-6-0"
+version = "0.1.0"
+description = "Kodecamp 6.0 Agentic AI"
+readme = "README.md"
+requires-python = ">=3.12"
+
+dependencies = [
+    "langchain>=0.3.0",
+    "langchain-core",
+    "langchain-community",
+    "langchain-groq",
+    "langchain-ollama",
+    "langchain-tavily",
+    "langgraph",
+    "fastapi",
+    "uvicorn",
+    "pydantic-settings",
+    "python-dotenv",
+    "faiss-cpu",
+    "streamlit",
+    "redis",
+    "supabase",
+    "neo4j",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "deepeval",
+    "giskard",
+    "agentops",
+    "langfuse",
+]
+
+[tool.uv]
+managed = true
